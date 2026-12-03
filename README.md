@@ -1,2 +1,2 @@
-# AstroVision-Dex
-Launcher and mission management platform for AstroVision DEX.
+# ASTRION DEX
+Launcher and mission management platform for Astrion DEX.
