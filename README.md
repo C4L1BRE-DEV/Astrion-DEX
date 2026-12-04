@@ -6,9 +6,9 @@ Earth Intelligence Systems
 
 ASTROVISION presents
 
-"Status" (https://img.shields.io/badge/Status-In%20Development-00BFA6)
-"Version" (https://img.shields.io/badge/Version-29.0-647DFF)
-"Platform" (https://img.shields.io/badge/Platform-ASTRION%20DEX-111827)
+"Status" In Development 
+"Version" v29.0
+"Platform" ASTRION DEX
 "License" (https://img.shields.io/badge/License-MIT-blue)
 
 🛰️ About the Project
